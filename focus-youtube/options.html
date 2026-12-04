@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Options - Focus Study With Me</title><link rel="stylesheet" href="ui.css"></head>
+<body class="page">
+  <h1>Options</h1>
+  <h2>Chaînes autorisées (3 ou 4 suffisent)</h2>
+  <form class="row" id="form">
+    <label for="ch" style="display:none">Chaîne</label>
+    <input type="text" id="ch" placeholder="@nom, lien de la chaîne ou identifiant UC..." autocomplete="off">
+    <button type="submit">Ajouter</button>
+  </form>
+  <p class="muted" id="err" role="alert"></p>
+  <ul id="list"></ul>
+  <h2>Durée de déblocage par tâche</h2>
+  <label for="min">Minutes</label>
+  <input type="number" id="min" min="1" max="120">
+  <script src="shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

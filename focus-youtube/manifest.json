@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Study With Me",
+  "version": "1.0.0",
+  "description": "YouTube ne garde que tes chaînes Study With Me. Une tâche terminée débloque YouTube quelques minutes.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Focus Study With Me" },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+      "js": ["shared.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

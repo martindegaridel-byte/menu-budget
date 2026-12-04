@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Focus Study With Me</title><link rel="stylesheet" href="ui.css"></head>
+<body>
+  <h1>Focus Study With Me</h1>
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+  <button class="ghost" id="relock" hidden>Reprendre le mode étude</button>
+  <h2>Mes tâches</h2>
+  <p class="muted" id="hint"></p>
+  <ul id="tasks"></ul>
+  <form class="row" id="form">
+    <label for="newTask" style="display:none">Nouvelle tâche</label>
+    <input type="text" id="newTask" placeholder="Ex. : fiche de révision chapitre 3" autocomplete="off">
+    <button type="submit">Ajouter</button>
+  </form>
+  <p><a href="#" id="opts">Options (chaînes autorisées, durée)</a></p>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

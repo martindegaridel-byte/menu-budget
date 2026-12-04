@@ -1,0 +1,20 @@
+:root { color-scheme: dark; }
+body { margin: 0; padding: 16px; width: 340px; background: #1c1b19; color: #f4efe6; font: 15px/1.5 system-ui, sans-serif; }
+body.page { width: auto; max-width: 520px; margin: 0 auto; }
+h1 { font: 700 20px/1.2 Georgia, serif; margin: 0 0 12px; }
+h2 { font-size: 14px; margin: 16px 0 8px; color: #cfc8ba; }
+label { display: block; font-size: 13px; color: #cfc8ba; margin-bottom: 4px; }
+input[type=text], input[type=number] { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 12px; background: #2d2b27; color: inherit; border: 1px solid #4a463f; border-radius: 8px; font: inherit; }
+button { min-height: 44px; padding: 0 16px; background: #e8553d; color: #1c1b19; border: 0; border-radius: 8px; font: 700 15px system-ui, sans-serif; cursor: pointer; }
+button.ghost { background: #2d2b27; color: #f4efe6; border: 1px solid #4a463f; }
+:focus-visible { outline: 2px solid #f4efe6; outline-offset: 2px; }
+ul { list-style: none; margin: 8px 0; padding: 0; }
+li { display: flex; align-items: center; gap: 8px; min-height: 44px; border-bottom: 1px solid #3a3731; }
+li span { flex: 1; word-break: break-word; }
+li.done span { text-decoration: line-through; color: #9a9385; }
+input[type=checkbox] { width: 24px; height: 24px; accent-color: #e8553d; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
+.status { padding: 12px; border-radius: 8px; background: #2d2b27; border: 1px solid #4a463f; font-variant-numeric: tabular-nums; margin-bottom: 12px; }
+.muted { color: #9a9385; font-size: 13px; }
+a { color: #f4efe6; }
